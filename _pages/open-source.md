@@ -7,7 +7,7 @@ title: "Open source"
 ## markovchain (R, CRAN)
 
 Contribuidor (`ctb`) de [markovchain](https://github.com/spedygiorgio/markovchain), el paquete de R para cadenas de Markov discretas y continuas.  
-Las funciones nuevas vienen de problemas que trabajo en clase (inventarios, colas, epidemiología, transporte) y el mantenedor las reunió en el PR de integración [#310](https://github.com/spedygiorgio/markovchain/pull/310).  
+Las funciones nuevas vienen de problemas que trabajo en clase (inventarios, colas, epidemiología, transporte) y el mantenedor las integró al paquete en diciembre de 2026 con el PR [#310](https://github.com/spedygiorgio/markovchain/pull/310) ✅  
 
 | Función | Qué hace | PR |
 |---|---|---|
@@ -17,7 +17,7 @@ Las funciones nuevas vienen de problemas que trabajo en clase (inventarios, cola
 | `boundedRandomWalk()` | Caminatas aleatorias con dos barreras | [#307](https://github.com/spedygiorgio/markovchain/pull/307) |
 | `ctmcFromEvents()` | CTMC multidimensionales construidas a partir de eventos | [#308](https://github.com/spedygiorgio/markovchain/pull/308) |
 | `thinningChain()` | Cadenas de adelgazamiento binomial / INAR(1) | [#309](https://github.com/spedygiorgio/markovchain/pull/309) |
-| `steadyStates()` | Corrección: estado estable real (no complejo) para CTMC | [#311](https://github.com/spedygiorgio/markovchain/pull/311) |
+| `steadyStates()` | Corrección: estado estable real (no complejo) para CTMC | [#311](https://github.com/spedygiorgio/markovchain/pull/311) (en revisión) |
 
 ## Proyectos propios
 

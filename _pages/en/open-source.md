@@ -8,7 +8,7 @@ description: "Open-source contributions by Mauricio Delgado Quintero, including 
 ## markovchain (R, CRAN)
 
 Contributor (`ctb`) to [markovchain](https://github.com/spedygiorgio/markovchain), the R package for discrete- and continuous-time Markov chains.  
-The new functions come from problems I work on in class (inventory, queues, epidemiology, transportation), and the maintainer merged them in integration PR [#310](https://github.com/spedygiorgio/markovchain/pull/310).  
+The new functions come from problems I work on in class (inventory, queues, epidemiology, transportation), and the maintainer merged them into the package in December 2026 via PR [#310](https://github.com/spedygiorgio/markovchain/pull/310) ✅  
 
 | Function | What it does | PR |
 |---|---|---|
@@ -18,7 +18,7 @@ The new functions come from problems I work on in class (inventory, queues, epid
 | `boundedRandomWalk()` | Random walks between two barriers | [#307](https://github.com/spedygiorgio/markovchain/pull/307) |
 | `ctmcFromEvents()` | Multidimensional CTMCs built from events | [#308](https://github.com/spedygiorgio/markovchain/pull/308) |
 | `thinningChain()` | Binomial thinning / INAR(1) chains | [#309](https://github.com/spedygiorgio/markovchain/pull/309) |
-| `steadyStates()` | Fix: real-valued (not complex) steady state for CTMCs | [#311](https://github.com/spedygiorgio/markovchain/pull/311) |
+| `steadyStates()` | Fix: real-valued (not complex) steady state for CTMCs | [#311](https://github.com/spedygiorgio/markovchain/pull/311) (under review) |
 
 ## Personal projects
 
