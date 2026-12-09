@@ -1,0 +1,33 @@
+es:
+  name: "Mauricio Delgado Quintero"
+  avatar: "/assets/images/foto.jpg"
+  home: "/"
+  bio: "Data Scientist<br>Instructor, Universidad de los Andes"
+  location: "Bogotá, Colombia"
+  links:
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/mrdelgadoq"
+    - label: "ORCID"
+      icon: "fab fa-fw fa-orcid"
+      url: "https://orcid.org/0009-0008-0156-0057"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/mauricio1308"
+
+en:
+  name: "Mauricio Delgado Quintero"
+  avatar: "/assets/images/foto.jpg"
+  home: "/en/"
+  bio: "Data Scientist<br>Instructor, Universidad de los Andes"
+  location: "Bogotá, Colombia"
+  links:
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/mrdelgadoq"
+    - label: "ORCID"
+      icon: "fab fa-fw fa-orcid"
+      url: "https://orcid.org/0009-0008-0156-0057"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/mauricio1308"

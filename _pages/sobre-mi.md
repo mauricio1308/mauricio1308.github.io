@@ -1,4 +1,5 @@
 ---
+ref: about
 permalink: /sobre-mi/
 title: "Sobre mí"
 ---

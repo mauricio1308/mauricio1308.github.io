@@ -1,4 +1,5 @@
 ---
+ref: research
 permalink: /investigacion/
 title: "Investigación"
 ---

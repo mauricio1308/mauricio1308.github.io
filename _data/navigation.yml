@@ -7,3 +7,13 @@ main:
     url: /open-source/
   - title: "Docencia"
     url: /docencia/
+
+main_en:
+  - title: "About"
+    url: /en/about/
+  - title: "Research"
+    url: /en/research/
+  - title: "Open source"
+    url: /en/open-source/
+  - title: "Teaching"
+    url: /en/teaching/

@@ -1,4 +1,5 @@
 ---
+ref: home
 permalink: /
 title: "¡Bienvenido!"
 ---

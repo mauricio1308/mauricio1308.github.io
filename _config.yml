@@ -45,3 +45,12 @@ defaults:
     values:
       layout: single
       author_profile: true
+      lang: es
+      author: es
+  - scope:
+      path: "_pages/en"
+      type: pages
+    values:
+      lang: en
+      locale: "en-US"
+      author: en

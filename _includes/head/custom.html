@@ -1,0 +1,12 @@
+<!-- start custom head snippets -->
+{% if page.ref %}
+  {% assign translations = site.pages | where: "ref", page.ref %}
+  {% for t in translations %}
+<link rel="alternate" hreflang="{{ t.lang | default: 'es' }}" href="{{ t.url | absolute_url }}">
+    {% if t.lang != "en" %}<link rel="alternate" hreflang="x-default" href="{{ t.url | absolute_url }}">{% endif %}
+  {% endfor %}
+{% endif %}
+<style>
+  .masthead__menu-item--lang a { font-weight: 600; white-space: nowrap; }
+</style>
+<!-- end custom head snippets -->

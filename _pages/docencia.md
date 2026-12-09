@@ -1,4 +1,5 @@
 ---
+ref: teaching
 permalink: /docencia/
 title: "Docencia"
 ---
