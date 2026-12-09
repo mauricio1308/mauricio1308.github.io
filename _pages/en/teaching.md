@@ -17,7 +17,7 @@ Since 2023 I have been an instructor in the Department of Industrial Engineering
 | Discrete-Event Simulation | IIND3113 | 2025-10 |
 | Intermediate Project: Business Consulting | IIND3006 | 2023-20 to 2025-10 |
 | Principles of Optimization | IIND2103 | 2024-19 |
-| Optimization Modeling (intersession) | IIND2107 | 2026-19 |
+| Optimization Modeling (intersession) | IIND2501 | 2026-19 |
 
 <small>Terms follow the Uniandes calendar: -10 is the first semester, -20 the second and -19 the intersession.</small>
 

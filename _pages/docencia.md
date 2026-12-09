@@ -16,7 +16,7 @@ Desde 2023 soy instructor en el Departamento de Ingeniería Industrial de la **U
 | Simulación de Eventos Discretos | IIND3113 | 2025-10 |
 | Proyecto Intermedio Consulta Empresarial | IIND3006 | 2023-20 a 2025-10 |
 | Principios de Optimización | IIND2103 | 2024-19 |
-| Modelado en Optimización (intersemestral) | IIND2107 | 2026-19 |
+| Modelado en Optimización (intersemestral) | IIND2501 | 2026-19 |
 
 En *Proyecto Intermedio Consulta Empresarial* acompaño equipos de estudiantes que resuelven problemas reales de empresas con datos y modelos cuantitativos.  
 
