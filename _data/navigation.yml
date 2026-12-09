@@ -1,0 +1,9 @@
+main:
+  - title: "Sobre mí"
+    url: /sobre-mi/
+  - title: "Investigación"
+    url: /investigacion/
+  - title: "Open source"
+    url: /open-source/
+  - title: "Docencia"
+    url: /docencia/
