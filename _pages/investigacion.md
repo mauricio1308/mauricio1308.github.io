@@ -33,4 +33,4 @@ Colaboro en proyectos interdisciplinarios con la Facultad de Medicina de la Univ
 
 ## Procesos estocásticos y software
 
-Mis aportes a [markovchain](/open-source/) nacen de problemas de clase: procesos de decisión de Markov, tiempos de ocupación en cadenas continuas, procesos de nacimiento y muerte y modelos de conteo INAR(1).
+Mis aportes a [markovchain](/open-source/) nacen de problemas de clase: procesos de decisión de Markov, tiempos de ocupación en cadenas continuas, procesos de nacimiento y muerte, colas, tiempos de absorción y modelos de conteo INAR(1).

@@ -34,4 +34,4 @@ I collaborate on interdisciplinary projects with the School of Medicine at Unive
 
 ## Stochastic processes and software
 
-My contributions to [markovchain](/en/open-source/) grow out of problems I work on in class: Markov decision processes, occupation times in continuous-time chains, birth–death processes and INAR(1) count models.
+My contributions to [markovchain](/en/open-source/) grow out of problems I work on in class: Markov decision processes, occupation times in continuous-time chains, birth–death processes, queues, absorption times and INAR(1) count models.
